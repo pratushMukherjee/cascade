@@ -1,0 +1,15 @@
+import { defineConfig } from 'vitest/config';
+
+export default defineConfig({
+  test: {
+    include: ['tests/**/*.test.ts'],
+    environment: 'node',
+    testTimeout: 10000,
+    globals: false,
+    server: {
+      deps: {
+        external: [/^node:/, 'node:sqlite'],
+      },
+    },
+  },
+});

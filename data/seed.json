@@ -1,0 +1,28 @@
+{
+  "users": [
+    { "email": "admin@gr0.dev", "role": "admin" },
+    { "email": "manager@gr0.dev", "role": "manager" },
+    { "email": "analyst@gr0.dev", "role": "analyst" }
+  ],
+  "campaigns": [
+    {
+      "name": "Winter D2C Prospecting",
+      "channel": "meta",
+      "budget": "10000.00"
+    },
+    {
+      "name": "Q2 Search Brand",
+      "channel": "google",
+      "budget": "25000.00"
+    },
+    {
+      "name": "LinkedIn ABM Retarget",
+      "channel": "linkedin",
+      "budget": "7500.00"
+    }
+  ],
+  "sample_creatives": [
+    "https://cdn.gr0.dev/creatives/winter-hero-01.jpg",
+    "https://cdn.gr0.dev/creatives/ugc-bundle-a.jpg"
+  ]
+}
